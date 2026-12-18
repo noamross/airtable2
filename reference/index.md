@@ -86,6 +86,10 @@ Schema inspection, base metadata, and backup/restore
   : Sync a metadata source to patch the base schema
 - [`air_meta_init()`](https://noamross.github.io/airtable2/reference/air_meta_init.md)
   : Seed the \_metadata table from the live schema
+- [`air_describe()`](https://noamross.github.io/airtable2/reference/air_describe.md)
+  : Generate descriptive metadata
+- [`air_describe_init()`](https://noamross.github.io/airtable2/reference/air_describe_init.md)
+  : Seed the \_description table from the output of air_describe
 - [`air_schema()`](https://noamross.github.io/airtable2/reference/air_schema.md)
   : Get schema for a base as a tidy tibble
 - [`air_dump()`](https://noamross.github.io/airtable2/reference/air_dump.md)

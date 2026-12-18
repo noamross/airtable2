@@ -4,6 +4,19 @@
 
 ### airtable2 0.1.2.9003
 
+- Add examples to air_write show the structure of attachment fields for
+  files.
+
+### airtable2 0.1.2.9004
+
+- Adds
+  [`air_describe()`](https://noamross.github.io/airtable2/reference/air_describe.md)
+  and
+  [`air_describe_init()`](https://noamross.github.io/airtable2/reference/air_describe_init.md),
+  a durable descriptive metadata routine. It stores base-level metadata
+  (creator, contact, license, etc.) in a `_description` table, since the
+  Airtable API cannot export base descriptions and record history is
+  time-limited. \## airtable2 0.1.2.9003
 - build query so it can have multiple fields
 - subset tbl_schema to the values in fields
 
@@ -20,7 +33,7 @@
 - all air\_\* functions that have a base_id parameter use the
   resolve_base_id function so that air_set_base() is respected.
 
-## airtable2 0.1.2.9000
+- ## airtable2 0.1.2.9000
 
 ### Breaking changes
 

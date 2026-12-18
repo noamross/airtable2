@@ -64,7 +64,7 @@ Invisible `NULL`. Side-effect: PATCHes changed fields in the base.
 
 3.  A length-1 character path to an **existing `.json`** file → read
     with
-    [`jsonlite::fromJSON()`](https://jeroen.r-universe.dev/jsonlite/reference/fromJSON.html).
+    [`jsonlite::fromJSON()`](https://rdrr.io/pkg/jsonlite/man/fromJSON.html).
 
 4.  A length-1 character string that matches neither 2 nor 3 → treated
     as a **table name** inside the base and read with
